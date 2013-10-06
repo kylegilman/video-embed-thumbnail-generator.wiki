@@ -1,0 +1,1 @@
+Welcome to the video-embed-thumbnail-generator wiki!
