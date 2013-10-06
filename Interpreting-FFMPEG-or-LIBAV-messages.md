@@ -1,4 +1,4 @@
-## FFMPEG and LIBAV (avconv) generate a lot of text that can be difficult to understand. Here are a few common messages and solutions:
+### FFMPEG and LIBAV (avconv) generate a lot of text that can be difficult to understand. Here are a few common messages and solutions:
 
 **`Unrecognized option 'b:a'` or `Unrecognized option 'b:v'`**
 
