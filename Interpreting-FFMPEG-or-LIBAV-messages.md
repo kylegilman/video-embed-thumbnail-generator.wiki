@@ -1,6 +1,6 @@
-FFMPEG and LIBAV (avconv) generate a lot of text that can be difficult to understand. Here are a few common messages and solutions:
+#### FFMPEG and LIBAV (avconv) generate a lot of text that can be difficult to understand.
 
-* **Successful operations usually end with lines like `[libx264 @ 0x7f852283c800]kb/s:27.79` or `video:0kB audio:0kB global headers:0kB muxing overhead 308.383234%`**
+**Successful operations usually end with lines like `[libx264 @ 0x7f852283c800]kb/s:27.79` or `video:0kB audio:0kB global headers:0kB muxing overhead 308.383234%`**
 
 If you're using qt-faststart to fix encoded H.264 headers for streaming, you'll see this:
 ```
@@ -12,6 +12,9 @@ copying rest of file...
 
 If you're using MP4Box, you'll see something like this:
 `ISO File Writing: |=================== | (98/100)`
+
+***
+**These are some common error messages:**
 
 * **`Unrecognized option 'b:a'` or `Unrecognized option 'b:v'`**
 
