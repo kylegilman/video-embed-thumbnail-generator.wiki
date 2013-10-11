@@ -18,7 +18,7 @@ If you're using MP4Box, you'll see something like this:
 
 * **`Unrecognized option 'b:a'` or `Unrecognized option 'b:v'`**
 
-You have an older version of FFMPEG that doesn't support the newer b:a and b:v options. Try "Enable legacy FFMPEG '-b' and '-ba' bitrate flags."
+    You have an older version of FFMPEG that doesn't support the newer b:a and b:v options. Try "Enable legacy FFMPEG '-b' and '-ba' bitrate flags."
 
 * **`Error while opening encoder for output stream #0.0 - maybe incorrect parameters such as bit_rate, rate, width or height`**
 
