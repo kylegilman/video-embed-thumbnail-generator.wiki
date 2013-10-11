@@ -1,5 +1,16 @@
 FFMPEG and LIBAV (avconv) generate a lot of text that can be difficult to understand. Here are a few common messages and solutions:
 
+* **Successful operations usually end with lines like `[libx264 @ 0x7f852283c800]kb/s:27.79` or `video:0kB audio:0kB global headers:0kB muxing overhead 308.383234%`**
+
+If you're using qt-faststart to fix encoded H.264 headers for streaming, you'll see this:
+` patching stco atom...
+ writing ftyp atom...
+ writing moov atom...
+ copying rest of file...`
+
+If you're using MP4Box, you'll see this:
+`/path/to/MP4Box -inter 500 /path/to/video.mp4`
+
 * **`Unrecognized option 'b:a'` or `Unrecognized option 'b:v'`**
 
 You have an older version of FFMPEG that doesn't support the newer b:a and b:v options. Try "Enable legacy FFMPEG '-b' and '-ba' bitrate flags."
