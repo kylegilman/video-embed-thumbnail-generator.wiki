@@ -31,4 +31,4 @@ Invalid value 'baseline' for option 'profile'`**
 
 * **`Unrecognized option 'movflags'`**
 
-    The movflags faststart option is very new. Change the `Method to fix encoded H.264 headers for streaming` setting to one of the other applications you might have on your server, or set it to "none."
+    The movflags faststart option is very new. Change the "Method to fix encoded H.264 headers for streaming" setting to one of the other applications you might have on your server, or set it to "none."
