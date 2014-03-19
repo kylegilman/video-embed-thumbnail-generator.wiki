@@ -8,6 +8,8 @@ Or add attributes to override any of the plugin settings:
 
 If there's a chance you already have the video shortcode in one of your posts and you don't want to end up with duplicate videos, you can add a check for the shortcode in the post content.
 
-```if ( !has_shortcode( $content, 'kgvid' ) && !has_shortcode( $content, 'fmp' ) ) {
+```
+if ( !has_shortcode( $content, 'kgvid' ) && !has_shortcode( $content, 'fmp' ) ) {
     echo do_shortcode('[KGVID]');
-}```
+}
+```
