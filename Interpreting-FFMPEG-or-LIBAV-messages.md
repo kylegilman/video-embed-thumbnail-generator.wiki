@@ -24,6 +24,10 @@ If you're using MP4Box, you'll see something like this:
 
     This is most likely related to an older version of FFMPEG. Try "Enable legacy FFMPEG parameters."
 
+* **`Error while opening encoder for output stream #0.1 - maybe incorrect parameters such as bit_rate, rate, width or height`**
+
+    Stream 0.1 is audio. Most likely your source audio has a very low sample rate. If you reduce the audio bitrate to a very low value it should solve this problem.
+
 * **`Unable to parse option value "baseline": undefined constant or missing (
 Invalid value 'baseline' for option 'profile'`**
 
