@@ -40,3 +40,7 @@ Invalid value 'baseline' for option 'profile'`**
 * **`ret 0, stream_spec v:0`**
 
     Enable the legacy FFMPEG rotation method.
+
+* **`Unrecognized option 'filter_complex'`**
+
+    Your FFMPEG version is too old to add watermarks. Clear the "Add watermark to encoded files" field.
