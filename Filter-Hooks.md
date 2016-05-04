@@ -31,6 +31,3 @@ Determining path, url, and existence of the various formats that can be generate
 **$movieurl** url of the original video file
 
 **$postID** WordPress post ID of the video file if it is in the database
-
-### Default
-array("libfdk_aac", "libfaac", "aac", "libvo_aacenc");
