@@ -6,7 +6,7 @@
 Adding, removing, or modifying video formats that the plugin encodes.
 
 ### Parameters
-**$video_formats** and array of video formats with structure
+**$video_formats** an array of video formats with structure
 ```
 "unique_format_identifier" => array(
 	"name" => 'Display name in settings',
@@ -18,7 +18,8 @@ Adding, removing, or modifying video formats that the plugin encodes.
 	"mime" => "mime type",
 	"suffix" => "text appended to filename including extension",
 	"vcodec" => "video codec used by ffmpeg to encode this format",
-	"default_encode" => "on" or false, does this format get encoded by default when the plugin is initialized
+	"default_encode" => "on" or false, does this format get encoded by default when the plugin is initialized,
+	"dont_embed" => "on" or false, should this format be skipped when generating a video player
 )
 ```
 
@@ -34,9 +35,16 @@ Example:
 	"mime" => "video/mp4",
 	"suffix" => "-720.mp4",
 	"vcodec" => "libx264",
-	"default_encode" => "on"
+	"default_encode" => "on",
+	"dont_embed" => false
 )
 ```
+
+**$return_replace** boolean, whether the 'replace original video with another format' format is returned
+
+**$return_custom** boolean, whether custom formats are returned
+
+**$return_dontembeds** boolean, whether formats that aren't used in video players are returned
 
 ## apply_filters('kgvid_aac_encoders', array $aac_array);
 
