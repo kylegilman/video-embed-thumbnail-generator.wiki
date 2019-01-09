@@ -1,5 +1,43 @@
 # Filter hooks for modifying the Video Embed & Thumbnail Generator WordPress plugin
 
+## apply_filters('kgvid_video_formats', $video_formats, $return_replace, $return_customs, $return_dontembeds);
+
+### Used for
+Adding, removing, or modifying video formats that the plugin encodes.
+
+### Parameters
+**$video_formats** and array of video formats with structure
+```
+"unique_format_identifier" => array(
+	"name" => 'Display name in settings',
+	"label" => 'Label if embedded in a source-selectable video player',
+	"width" => maximum width (integer),
+	"height" => maximum height (integer),
+	"type" => 'video format' (h264, ogv, webm, vp9),
+	"extension" => "file extension",
+	"mime" => "mime type",
+	"suffix" => "text appended to filename including extension",
+	"vcodec" => "video codec used by ffmpeg to encode this format",
+	"default_encode" => "on" or false, does this format get encoded by default when the plugin is initialized
+)
+```
+
+Example:
+```
+"720" => array(
+	"name" => "720p H.264",
+	"label" => '720p',
+	"width" => 1280,
+	"height" => 720,
+	"type" => "h264",
+	"extension" => "mp4",
+	"mime" => "video/mp4",
+	"suffix" => "-720.mp4",
+	"vcodec" => "libx264",
+	"default_encode" => "on"
+)
+```
+
 ## apply_filters('kgvid_aac_encoders', array $aac_array);
 
 ### Used for
